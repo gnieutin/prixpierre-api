@@ -18,7 +18,7 @@
     <description>API REST de PrixPierre, produit fictif pour la formation Claude AI pour la tech Flash</description>
 
     <properties>
-        <java.version>21</java.version>
+        <java.version>25</java.version>
     </properties>
 
     <dependencies>
